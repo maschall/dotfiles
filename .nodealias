@@ -5,4 +5,7 @@ if is_osx; then
 	
 	[ -s "$NVM_DIR/nvm.sh" ] || unset NVM_DIR
 	[ -s "$NVM_DIR/nvm.sh" ] || `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | PROFILE=/dev/null bash`
+    
+    # Load Angular CLI autocompletion.
+    # source <(ng completion script)
 fi

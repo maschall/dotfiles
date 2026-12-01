@@ -31,6 +31,11 @@ is_zsh && unsetopt null_glob
 is_zsh || shopt -u nullglob
 
 PATH=$DIRECTORY/.bin:$PATH
+for subfolder in $DIRECTORY/.bin/*/; do
+    if [ -d $subfolder ]; then
+        PATH=$subfolder:$PATH
+    fi
+done
 PATH=/usr/local/sbin:$PATH
 
 alias pushaliases="(cd $DIRECTORY && git add -A && git commit -a -m \"$(date)\" && git push origin master)"
