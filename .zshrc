@@ -12,6 +12,8 @@ DISABLE_UNTRACKED_FILES_DIRTY="true"
 
 HIST_STAMPS="mm/dd/yyyy"
 
+fpath=(~/development/engine-tart/completions /opt/homebrew/share/zsh/site-functions $fpath)
+
 plugins=(git)
 autoload -U compinit && compinit
 
